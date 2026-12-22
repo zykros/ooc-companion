@@ -1,0 +1,13 @@
+{
+  "client_id": "https://zykros.github.io/ooc-companion/higgsfield-client.json",
+  "client_name": "OOC Companion",
+  "client_uri": "https://github.com/zykros/ooc-companion",
+  "redirect_uris": [
+    "http://127.0.0.1:51249/higgsfield/callback",
+    "http://127.0.0.1:51250/higgsfield/callback",
+    "http://127.0.0.1:51251/higgsfield/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
